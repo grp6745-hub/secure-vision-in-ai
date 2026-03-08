@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>SecureVision AI Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>SecureVision AI Login</h2>
+
+<form action="verify.html" onsubmit="return checkPassword()">
+
+<label>Name</label>
+<input type="text" required>
+
+<label>Username</label>
+<input type="text" required>
+
+<label>Password</label>
+<input type="password" id="password" required>
+
+<label>Confirm Password</label>
+<input type="password" id="confirmPassword" required>
+
+<button type="submit">Verify</button>
+
+</form>
+
+</div>
+
+<script>
+
+function checkPassword(){
+
+let p=document.getElementById("password").value;
+let c=document.getElementById("confirmPassword").value;
+
+if(p!==c){
+alert("Passwords do not match");
+return false;
+}
+
+return true;
+
+}
+
+</script>
+
+</body>
+</html>
